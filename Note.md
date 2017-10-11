@@ -1,6 +1,6 @@
 # 小手先のこと
-## パラメータの初期化
-* Xavierの初期値
+## Paramaters Initialization
+*  Xavier Initialization
 
 ## データの前処理
 * 白色化
